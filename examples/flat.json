@@ -1,0 +1,37 @@
+{
+  "da": {
+    "start_utc": "2026-01-01T18:00:00Z",
+    "reserve_mw": "20",
+    "reserve_price_usd_per_mw_h": "6"
+  },
+  "rt": [
+    {
+      "start_utc": "2026-01-01T18:00:00Z",
+      "reserve_mw": "5",
+      "reserve_price_usd_per_mw_h": "12",
+      "energy_imbalance_mw": "15",
+      "energy_price_usd_per_mwh": "50"
+    },
+    {
+      "start_utc": "2026-01-01T18:15:00Z",
+      "reserve_mw": "5",
+      "reserve_price_usd_per_mw_h": "12",
+      "energy_imbalance_mw": "15",
+      "energy_price_usd_per_mwh": "50"
+    },
+    {
+      "start_utc": "2026-01-01T18:30:00Z",
+      "reserve_mw": "5",
+      "reserve_price_usd_per_mw_h": "12",
+      "energy_imbalance_mw": "15",
+      "energy_price_usd_per_mwh": "50"
+    },
+    {
+      "start_utc": "2026-01-01T18:45:00Z",
+      "reserve_mw": "5",
+      "reserve_price_usd_per_mw_h": "12",
+      "energy_imbalance_mw": "15",
+      "energy_price_usd_per_mwh": "50"
+    }
+  ]
+}
